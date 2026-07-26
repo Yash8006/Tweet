@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Logged Out | Chai aur Tweet
+{% endblock %}
+
+{% block content %}
+    <div class="row justify-content-center py-5">
+        <div class="col-12 col-sm-10 col-md-7 col-lg-5 col-xl-4 text-center">
+
+            <div class="display-4 mb-3">👋</div>
+
+            <h1 class="h2 fw-bold mb-3">You've been logged out</h1>
+
+            <p class="text-secondary mb-4">
+                Thanks for using Chai aur Tweet! Come back anytime.
+            </p>
+
+            <div class="d-flex gap-2 justify-content-center">
+                <a href="{% url 'login' %}" class="btn btn-primary px-4">
+                    Log In Again
+                </a>
+                <a href="{% url 'tweet_list' %}" class="btn btn-outline-secondary px-4">
+                    Browse Tweets
+                </a>
+            </div>
+        </div>
+    </div>
+{% endblock %}
